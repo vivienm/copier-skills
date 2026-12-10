@@ -9,7 +9,7 @@ validates the skills.
 
 ## Quickstart
 
-First, [install Copier][copier-install].
+First, [install Copier 9.19.1 or later][copier-install].
 
 To create a project, run Copier and answer the prompts:
 
@@ -31,8 +31,9 @@ Replace the `do-something` example with your own skill and update the list in
 npx --yes prettier --write --prose-wrap always --print-width 80 '**/*.md'
 ```
 
-Commit your project files. To update the project later, run the following from a
-clean working tree:
+Commit your project files, including `.copier-answers.yml`, to enable updates.
+To update the project later, run the following from a clean working tree in the
+generated project's directory:
 
 ```bash
 copier update --skip-answered
