@@ -8,6 +8,27 @@ _envops:
 
 _subdirectory: "template"
 
+_message_after_copy: |
+  From the generated project directory, initialize Git.
+
+      git init -b main
+
+  Replace the example skill and update its entry in README.md.
+  With npm installed, format the Markdown files:
+
+      npx --yes prettier --write --prose-wrap always --print-width 80 '**/*.md'
+  {% if forge == 'github' %}
+
+  Install pinact from https://github.com/suzuki-shunsuke/pinact/blob/main/INSTALL.md.
+  To update and pin the GitHub Actions references, run:
+
+      pinact run --update
+
+  Review the workflow changes before committing. Updates can include new major versions.
+  {% endif %}
+
+  Commit the project files, including .copier-answers.yml.
+
 project_name:
   help: "Project name"
   type: "str"

@@ -31,6 +31,18 @@ Replace the `do-something` example with your own skill and update the list in
 npx --yes prettier --write --prose-wrap always --print-width 80 '**/*.md'
 ```
 
+If you chose GitHub, you can update and pin the workflow actions before the
+first commit. Follow the
+[pinact installation guide](https://github.com/suzuki-shunsuke/pinact/blob/main/INSTALL.md),
+then run:
+
+```bash
+pinact run --update
+```
+
+Review the workflow changes before committing. Updates can include new major
+versions.
+
 Commit your project files, including `.copier-answers.yml`, to enable updates.
 To update the project later, run the following from a clean working tree in the
 generated project's directory:
